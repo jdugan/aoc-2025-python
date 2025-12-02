@@ -20,4 +20,4 @@ class Day12:
     # -----------------------------------------------------
 
     def __data(self):
-        return Reader().to_lines("day12/data/input.txt")
+        return Reader().to_lines("src/day12/data/input.txt")

@@ -17,12 +17,12 @@ from src.day12.runner import Day12
 # ---------------------------------------------------------
 
 def test_day01():
-    assert Day01().puzzle1() == -1
-    assert Day01().puzzle2() == -2
+    assert Day01().puzzle1() == 982
+    assert Day01().puzzle2() == 6106
 
 def test_day02():
-    assert Day02().puzzle1() == -1
-    assert Day02().puzzle2() == -2
+    assert Day02().puzzle1() == 19574776074
+    assert Day02().puzzle2() == 25912654282
 
 def test_day03():
     assert Day03().puzzle1() == -1
