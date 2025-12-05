@@ -17,7 +17,7 @@ from src.day12.runner import Day12
 # ---------------------------------------------------------
 
 if __name__ == "__main__":
-    runner = Day03()
+    runner = Day05()
 
     print("")
     print(f"DAY {runner.day()}:")

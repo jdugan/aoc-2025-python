@@ -20,7 +20,7 @@ def test_day01():
     assert Day01().puzzle1() == 982
     assert Day01().puzzle2() == 6106
 
-def test_day02():
+def test_day02():                                    # annoyingly slow
     assert Day02().puzzle1() == 19574776074
     assert Day02().puzzle2() == 25912654282
 
@@ -29,12 +29,12 @@ def test_day03():
     assert Day03().puzzle2() == 173416889848394
 
 def test_day04():
-    assert Day04().puzzle1() == -1
-    assert Day04().puzzle2() == -2
+    assert Day04().puzzle1() == 1393
+    assert Day04().puzzle2() == 8643
 
 def test_day05():
-    assert Day05().puzzle1() == -1
-    assert Day05().puzzle2() == -2
+    assert Day05().puzzle1() == 674
+    assert Day05().puzzle2() == 352509891817881
 
 def test_day06():
     assert Day06().puzzle1() == -1
