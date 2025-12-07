@@ -10,7 +10,7 @@ class Day01:
 
     def puzzle1(self):
         count, pos, size = 0, 50, 100
-        for (dir, dist) in self.__data():
+        for (dir, dist) in self._data():
             pos += (dir * dist)
             pos = (pos + size) % size
             if pos == 0:
@@ -19,7 +19,7 @@ class Day01:
 
     def puzzle2(self):
         count, pos, size = 0, 50, 100
-        for (dir, dist) in self.__data():
+        for (dir, dist) in self._data():
             count1 = dist // size
             dist1  = dist % size
             pos1   = pos + (dir * dist1)
@@ -34,11 +34,11 @@ class Day01:
     # Private Methods
     # -----------------------------------------------------
 
-    def __data(self):
+    def _data(self):
         lines = Reader().to_lines("src/day01/data/input.txt")
-        return [self.__parse(line) for line in lines]
+        return [self._parse(line) for line in lines]
 
-    def __parse(self, line):
+    def _parse(self, line):
         dir  = 1 if line[0] == 'R' else -1
         dist = int(line[1:])
         return (dir, dist)

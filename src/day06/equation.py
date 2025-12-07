@@ -1,3 +1,5 @@
+import math
+
 class Equation:
     # -----------------------------------------------------
     # Configuration
@@ -19,7 +21,4 @@ class Equation:
         if self.operator == "+":
             return sum(self.terms)
         else:
-            result = 1
-            for term in self.terms:
-                result *= term
-            return result
+            return math.prod(self.terms)

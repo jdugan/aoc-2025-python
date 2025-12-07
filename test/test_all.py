@@ -41,8 +41,8 @@ def test_day06():
     assert Day06().puzzle2() == 12608160008022
 
 def test_day07():
-    assert Day07().puzzle1() == -1
-    assert Day07().puzzle2() == -2
+    assert Day07().puzzle1() == 1592
+    assert Day07().puzzle2() == 17921968177009
 
 def test_day08():
     assert Day08().puzzle1() == -1

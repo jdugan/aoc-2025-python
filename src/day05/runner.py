@@ -10,11 +10,11 @@ class Day05:
         return 5
 
     def puzzle1(self):
-        inventory = self.__data()
+        inventory = self._data()
         return inventory.count_fresh_ids()
 
     def puzzle2(self):
-        inventory = self.__data()
+        inventory = self._data()
         return inventory.total_fresh_ids()
 
 
@@ -22,7 +22,7 @@ class Day05:
     # Private Methods
     # -----------------------------------------------------
 
-    def __data(self):
+    def _data(self):
         ranges = []
         ids    = []
         lines  = Reader().to_lines("src/day05/data/input.txt")

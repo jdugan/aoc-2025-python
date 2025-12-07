@@ -1,16 +1,17 @@
-.calendar .calendar-color-k { color: #666; }
-.calendar .calendar-color-u { color: #06f; }
-.calendar .calendar-color-t { color: #32211a; }
-.calendar .calendar-color-Y { color: #ff6; text-shadow: 0 0 5px #ff6, 0 0 10px #ff6, 0 0 15px #ff6; }
-.calendar .calendar-color-v { color: #b6f; }
-.calendar .calendar-color-y { color: #ff6; }
-.calendar .calendar-color-o { color: #f90; }
-.calendar .calendar-color-g { color: #0f0; }
-.calendar .calendar-color-w { color: #fff; }
-.calendar .calendar-color-r { color: #f00; }
-.calendar .calendar-color-d { color: #a74; }
-.calendar .calendar-color-f { color: #090; }
 .calendar .calendar-color-ff { color: #f90; text-shadow: 0 0 5px #f90, 0 0 10px #f90, 0 0 15px #f90; }
+.calendar .calendar-color-yy { color: #ff6; text-shadow: 0 0 5px #ff6, 0 0 10px #ff6, 0 0 15px #ff6; }
 .calendar .calendar-color-a { color: #999; }
+.calendar .calendar-color-d { color: #a74; }
+.calendar .calendar-color-e { color: #0aa; }
+.calendar .calendar-color-f { color: #090; }
+.calendar .calendar-color-g { color: #0f0; }
+.calendar .calendar-color-k { color: #666; }
 .calendar .calendar-color-m { color: #abc; }
 .calendar .calendar-color-n { color: #9b715b; }
+.calendar .calendar-color-o { color: #f90; }
+.calendar .calendar-color-r { color: #f00; }
+.calendar .calendar-color-t { color: #32211a; }
+.calendar .calendar-color-u { color: #06f; }
+.calendar .calendar-color-v { color: #b6f; }
+.calendar .calendar-color-w { color: #fff; }
+.calendar .calendar-color-y { color: #ff6; }

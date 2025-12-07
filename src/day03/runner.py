@@ -10,11 +10,11 @@ class Day03:
         return 3
 
     def puzzle1(self):
-        joltages = [self.__calculate_joltage(line, 2) for line in self.__data()]
+        joltages = [self._calculate_joltage(line, 2) for line in self._data()]
         return sum(joltages)
 
     def puzzle2(self):
-        joltages = [self.__calculate_joltage(line, 12) for line in self.__data()]
+        joltages = [self._calculate_joltage(line, 12) for line in self._data()]
         return sum(joltages)
 
 
@@ -22,13 +22,13 @@ class Day03:
     # Private Methods
     # -----------------------------------------------------
 
-    def __calculate_joltage(self, line, size):
-        digits = self.__find_largest(list(), line, size)
+    def _calculate_joltage(self, line, size):
+        digits = self._find_largest(list(), line, size)
         strs = [str(i) for i in digits]
         s    = ''.join(strs)
         return int(s)
 
-    def __find_largest(self, digits, line, size):
+    def _find_largest(self, digits, line, size):
         if size == 0:
             return digits
         else:
@@ -43,7 +43,7 @@ class Day03:
                     max_idx = idx
             digits.append(max_val)
             line = search_str[max_idx + 1:] + remain_str
-            return self.__find_largest(digits, line, size)
+            return self._find_largest(digits, line, size)
 
-    def __data(self):
+    def _data(self):
         return Reader().to_lines("src/day03/data/input.txt")

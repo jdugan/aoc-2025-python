@@ -10,15 +10,15 @@ class Day02:
         return 2
 
     def puzzle1(self):
-        ranges    = self.__ranges()
-        chunks    = self.__chunks_map(ranges, 2)
+        ranges    = self._ranges()
+        chunks    = self._chunks_map(ranges, 2)
         checksums = [r.calculate_checksum(chunks) for r in ranges]
         return sum(checksums)
 
     # 25912654282
     def puzzle2(self):
-        ranges = self.__ranges()
-        chunks = self.__chunks_map(ranges, 100)
+        ranges = self._ranges()
+        chunks = self._chunks_map(ranges, 100)
         checksums = [r.calculate_checksum(chunks) for r in ranges]
         return sum(checksums)
 
@@ -27,7 +27,7 @@ class Day02:
     # Private Methods
     # -----------------------------------------------------
 
-    def __chunks_map(self, ranges, max_chunks):
+    def _chunks_map(self, ranges, max_chunks):
         chunks = {}
         for r in ranges:
             min_size = len(str(r.start))
@@ -43,7 +43,7 @@ class Day02:
                     chunks[nlen] = chunk_sizes
         return chunks
 
-    def __ranges(self):
+    def _ranges(self):
         line = Reader().to_lines("src/day02/data/input.txt")[0]
         strs = line.split(",")
         return [Range(s) for s in strs]

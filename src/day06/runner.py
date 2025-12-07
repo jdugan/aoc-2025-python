@@ -12,12 +12,12 @@ class Day06:
         return 6
 
     def puzzle1(self):
-        eqs   = self.__human_equations()
+        eqs   = self._human_equations()
         calcs = [eq.calculate() for eq in eqs]
         return sum(calcs)
 
     def puzzle2(self):
-        eqs   = self.__cephalopod_equations()
+        eqs   = self._cephalopod_equations()
         calcs = [eq.calculate() for eq in eqs]
         return sum(calcs)
 
@@ -29,7 +29,7 @@ class Day06:
     def __data(self):
         return Reader().to_raw_lines("src/day06/data/input.txt")
 
-    def __cephalopod_equations(self):
+    def _cephalopod_equations(self):
         eqs   = []
         lines = self.__data()
         cols  = {}
@@ -55,7 +55,7 @@ class Day06:
                     terms.append(int(term))
         return eqs
 
-    def __human_equations(self):
+    def _human_equations(self):
         eqs   = []
         lines = self.__data()
         lines.reverse()

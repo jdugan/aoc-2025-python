@@ -4,7 +4,7 @@ class Inventory:
     # -----------------------------------------------------
 
     def __init__(self, ranges, ids):
-        self.ranges = self.__compact_ranges_recursively(ranges)
+        self.ranges = self._compact_ranges_recursively(ranges)
         self.ids    = ids
 
 
@@ -32,14 +32,14 @@ class Inventory:
     # Private Methods
     # -----------------------------------------------------
 
-    def __compact_ranges_recursively(self, ranges):
+    def _compact_ranges_recursively(self, ranges):
         prev = 0
         while prev != len(ranges):
             prev   = len(ranges)
-            ranges = self.__compact_ranges(ranges)
+            ranges = self._compact_ranges(ranges)
         return ranges
 
-    def __compact_ranges(self, ranges):
+    def _compact_ranges(self, ranges):
         ranges.sort()
         compacted = []
         current_start, current_end = ranges[0]

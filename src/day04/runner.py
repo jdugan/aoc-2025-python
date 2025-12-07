@@ -10,27 +10,27 @@ class Day04:
         return 4
 
     def puzzle1(self):
-        return self.__remove_rolls_once(self.__grid())
+        return self._remove_rolls_once(self._grid())
 
     def puzzle2(self):
-        return self.__remove_rolls_recursively(self.__grid(), 0)
+        return self._remove_rolls_recursively(self._grid(), 0)
 
 
     # -----------------------------------------------------
     # Private Methods
     # -----------------------------------------------------
 
-    def __remove_rolls_once(self, grid):
-        _, count = self.__remove_rolls(grid, 0)
+    def _remove_rolls_once(self, grid):
+        _, count = self._remove_rolls(grid, 0)
         return count
 
-    def __remove_rolls_recursively(self, grid, count):
-        new_grid, new_count = self.__remove_rolls(grid, count)
+    def _remove_rolls_recursively(self, grid, count):
+        new_grid, new_count = self._remove_rolls(grid, count)
         if new_count > count:
-            return self.__remove_rolls_recursively(new_grid, new_count)
+            return self._remove_rolls_recursively(new_grid, new_count)
         return new_count
 
-    def __remove_rolls(self, grid, total_count):
+    def _remove_rolls(self, grid, total_count):
         count = 0
         ids   = []
         for id, point in grid.items():
@@ -46,7 +46,7 @@ class Day04:
             del grid[id]
         return (grid, total_count)
 
-    def __grid(self):
+    def _grid(self):
         grid  = {}
         lines = Reader().to_lines("src/day04/data/input.txt")
         for y, line in enumerate(lines):
