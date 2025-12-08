@@ -1,3 +1,4 @@
+from src.day08.playground import Playground
 from src.utility.reader import Reader
 
 class Day08:
@@ -8,11 +9,14 @@ class Day08:
     def day(_):
         return 8
 
+    # 17024 <- low
     def puzzle1(self):
-        return -1
+        playground, max_pairs = self.__data()
+        return playground.rough_size(max_pairs)
 
     def puzzle2(self):
-        return -2
+        playground, _ = self.__data()
+        return playground.cable_length()
 
 
     # -----------------------------------------------------
@@ -20,4 +24,12 @@ class Day08:
     # -----------------------------------------------------
 
     def __data(self):
-        return Reader().to_lines("src/day08/data/input.txt")
+        lines     = Reader().to_lines("src/day08/data/input.txt")
+        max_pairs = int(lines[0])
+        boxes     = []
+        for line in lines[1:]:
+            dims = list(map(int, line.split(",")))
+            box  = (dims[0], dims[1], dims[2])
+            boxes.append(box)
+        boxes.sort()
+        return Playground(boxes), max_pairs
