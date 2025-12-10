@@ -12,7 +12,6 @@ class Grid:
         self.min_y      = min(p.y for p in points)
         self.max_y      = max(p.y for p in points)
         self.points     = self._reorder_points(points)
-        # self.points_map = self._build_points_map(self.points)
 
 
     # -----------------------------------------------------
