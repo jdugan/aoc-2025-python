@@ -1,3 +1,4 @@
+from src.day11.network import Network
 from src.utility.reader import Reader
 
 class Day11:
@@ -9,10 +10,14 @@ class Day11:
         return 11
 
     def puzzle1(self):
-        return -1
+        network = self.__data()
+        count   = network.count_restricted_paths("you", "out", [])
+        return count
 
     def puzzle2(self):
-        return -2
+        network = self.__data()
+        count   = network.count_restricted_paths("svr", "out", ["dac","fft"])
+        return count
 
 
     # -----------------------------------------------------
@@ -20,4 +25,11 @@ class Day11:
     # -----------------------------------------------------
 
     def __data(self):
-        return Reader().to_lines("src/day11/data/input.txt")
+        devices = {}
+        lines   = Reader().to_lines("src/day11/data/input.txt")
+        for line in lines:
+            parts = line.split(": ")
+            source  = parts[0].strip()
+            outputs = parts[1].split(" ")
+            devices[source] = outputs
+        return Network(devices)
