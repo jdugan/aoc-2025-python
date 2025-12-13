@@ -16,7 +16,7 @@ class Day10:
 
     def puzzle2(self):
         machines = self.__data()
-        presses  = [m.fewest_presses_to_joltage_target() for m in machines[4:5]]
+        presses  = [m.fewest_presses_to_joltage_target() for m in machines]
         return sum(presses)
 
 

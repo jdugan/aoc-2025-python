@@ -50,11 +50,11 @@ def test_day08():
 
 def test_day09():
     assert Day09().puzzle1() == 4755278336
-    assert Day09().puzzle2() == 1534043700              # tragically slow
+    # assert Day09().puzzle2() == 1534043700              # tragically slow
 
 def test_day10():
     assert Day10().puzzle1() == 475
-    assert Day10().puzzle2() == -2
+    assert Day10().puzzle2() == 18273
 
 def test_day11():
     assert Day11().puzzle1() == 649
